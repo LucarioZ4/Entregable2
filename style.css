@@ -1,0 +1,53 @@
+/*ESTILOS PARA ENCABEZADOS*/
+header{
+    background-color:rgba(112, 215, 231, 0.778);
+    padding: 20px;
+    text-align: center;
+}
+
+/*Estilos para la barra de navegación*/
+nav a{
+    color: rgb(98, 218, 196);
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+nav a:hover{
+    color: indianred;
+
+}
+
+/*Estilo para la seleccion Principal*/
+.contenedor{
+    width: 98%;
+    margin: 20px auto;
+    padding: 15px;
+    background-color: mediumorchid;
+    border-radius: 8px;
+    box-shadow:  0 0 10px rgb(214, 134, 203);
+}
+.contenedor h2{
+    color: darkslateblue;
+    font-size: 16px;
+}
+.contenedor p{
+    color: darkorchid;
+    font-size: 16px;
+    line-height: 1.6;
+}
+footer{
+    background-color: rgb(21, 84, 95);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 20px;
+}
+main{
+    background: linear-gradient(135deg, rgb(195, 209, 208), #5ac8c8);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    color: #000000;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 20px;
+}
